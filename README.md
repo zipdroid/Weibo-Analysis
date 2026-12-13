@@ -4,7 +4,7 @@ Fine-tunes a Qwen model to perform multiclass sentiment analysis on Weibo posts 
 The dataset used was: [https://huggingface.co/datasets/souljoy/COVID-19_weibo_emotion
 ](url)  
 
-Link to model: [https://huggingface.co/datasets/souljoy/COVID-19_weibo_emotion](url)  
+Link to model: [https://huggingface.co/fwheel/my-chinese-emotion-qwen](url)
 ## Training setup
 Model: Qwen2.5-0.5B  
 
