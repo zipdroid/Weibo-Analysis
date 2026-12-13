@@ -1,0 +1,37 @@
+{
+  "hf_model": "https://huggingface.co/fwheel/my-chinese-emotion-qwen",
+  "model": "Qwen/Qwen2.5-0.5B (full fine-tune, 6-class sequence classification head)",
+  "dataset": "souljoy/COVID-19_weibo_emotion",
+  "splits": {
+    "train": 8606,
+    "validation": 2000,
+    "test": 5000
+  },
+  "test": {
+    "loss": 1.7548118829727173,
+    "accuracy": 0.7858,
+    "macro_f1": 0.6464770011023085
+  },
+  "baselines_test": {
+    "majority_class(happy)": {
+      "accuracy": 0.4926,
+      "macro_f1": 0.11000937960605654
+    },
+    "tfidf_char_1-3gram_logreg": {
+      "accuracy": 0.725,
+      "macro_f1": 0.5066563563417006
+    }
+  },
+  "training": {
+    "runtime_seconds": 1772.8,
+    "steps": 807,
+    "epochs": 3,
+    "hardware": "2x Tesla T4 (Kaggle)",
+    "learning_rate": 2e-05,
+    "per_device_train_batch_size": 8,
+    "gradient_accumulation_steps": 2,
+    "fp16": true,
+    "max_length": 128,
+    "best_checkpoint_metric": "macro_f1 (validation)"
+  }
+}

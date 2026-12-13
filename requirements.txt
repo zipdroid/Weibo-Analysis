@@ -1,0 +1,7 @@
+transformers>=4.56
+datasets
+accelerate
+huggingface_hub
+scikit-learn
+numpy
+torch

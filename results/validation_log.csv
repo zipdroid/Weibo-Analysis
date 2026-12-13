@@ -1,0 +1,4 @@
+epoch,validation_loss,validation_accuracy,validation_macro_f1
+1,1.504030,0.740000,0.606222
+2,1.429091,0.771500,0.624078
+3,1.790531,0.775500,0.642405
