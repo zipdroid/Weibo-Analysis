@@ -1,7 +1,9 @@
 # Weibo-Analysis
 Fine-tunes a Qwen model to perform multiclass sentiment analysis on Weibo posts in Chinese. This was my first time using the Hugging Face Transformers library by myself, and the purpose of this was mostly to play around with it.  
+
 The dataset used was: [https://huggingface.co/datasets/souljoy/COVID-19_weibo_emotion
 ](url)  
+
 Link to model: [https://huggingface.co/datasets/souljoy/COVID-19_weibo_emotion](url)  
 ## Training setup
 Model: Qwen2.5-0.5B  
